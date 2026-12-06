@@ -10,6 +10,19 @@
 	<script>
 		function secondHighest(arr) {
 			//Write your code here
+let highest = -Infinity;
+			let secHighest = -Infinity;
+
+			for (let item of arr) {
+				let num = Number(item); // Convert string input to a number
+				if (num > highest) {
+					secHighest = highest;
+					highest = num;
+				} else if (num > secHighest && num < highest) {
+					secHighest = num;
+				}
+			}
+			return secHighest;
 			
 		}
 
