@@ -3,14 +3,16 @@
 <html>
 
 <head>
-	<link rel="stylesheet" href="styles.css">
+	<!-- <link rel="stylesheet" href="styles.css"> -->
 </head>
 
 <body>	
 	<script>
 		function secondHighest(arr) {
 			//Write your code here
-let highest = -Infinity;
+			if(arr.length===0)return -Infinity;
+			if(arr.length===1)return -Infinity;
+            let highest = -Infinity;
 			let secHighest = -Infinity;
 
 			for (let item of arr) {
@@ -34,10 +36,10 @@ let highest = -Infinity;
 			}
 			alert(secondHighest(arr));
 		}
-		Main();
+		// Main();
 	</script>
 
-    <script type="text/javascript" src="./script.js">
+    <!-- <script type="text/javascript" src="./script.js"> -->
 </script>
 
 </body>
